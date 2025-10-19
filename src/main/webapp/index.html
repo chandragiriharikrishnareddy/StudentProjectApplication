@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Management System</h1>
+        <div class="button-group">
+        <button type="button" onclick="addStudent()">Add Student</button>
+        <button type="button" onclick="updateStudent()">Update Student</button>
+        <button type="button" onclick="deleteStudent()">Delete Student</button>
+        <button type="button" onclick="getStudent()">Get Student</button>
+        <button type="button" onclick="getAllStudents()">Get All Students</button>
+        </div>
+    </div>
+    <script>
+        function addStudent() {
+        	window.location.href="addstudent.html";
+        }
+        function updateStudent() { window.location.href="updateStudent.html" }
+        function deleteStudent() { window.location.href="deleteStudent.html" }
+        function getStudent() { window.location.href="getStudent.html" }
+        function getAllStudents() {window.location.href="getAllStudent.html" }
+    </script>
+</body>
+</html>

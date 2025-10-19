@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="addstudent.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Form</h1>
+        <form action="AddStudentServlet" method="post">
+
+            <div class="input-group">
+                <label for="studentName">Name:</label>
+                <input type="text" id="studentName" name="studentName" placeholder="Enter Name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="studentEmail">Email:</label>
+                <input type="email" id="studentEmail" name="studentEmail" placeholder="Enter Email" required>
+            </div>
+
+            <div class="input-group">
+                <label for="studentPhone">Phone Number:</label>
+                <input type="tel" id="studentPhone" name="studentPhone" placeholder="Enter Phone Number" required>
+            </div>
+
+            <div class="input-group">
+                <label for="studentDob">Date of Birth:</label>
+                <input type="date" id="studentDob" name="studentDob" required>
+            </div>
+
+            <div class="input-group">
+                <label for="studentGender">Gender:</label>
+                <select id="studentGender" name="studentGender" required>
+                    <option value="">Select Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="studentDept">Department:</label>
+                <input type="text" id="studentDept" name="studentDept" placeholder="Enter Department" required>
+            </div>
+
+            <div class="input-group">
+                <label for="studentAddress">Address:</label>
+                <textarea id="studentAddress" name="studentAddress" placeholder="Enter Address" required></textarea>
+            </div>
+
+            <div class="button-group">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
